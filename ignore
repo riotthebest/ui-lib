@@ -1,1 +1,31 @@
+```-- Load the library (paste this in a LocalScript)
+local UILibrary = loadstring(game:HttpGet("PASTE_THE_RAW_CODE_HERE"))()
+
+-- Create window
+local window = UILibrary:CreateWindow("My Awesome UI")
+
+-- Add elements with smooth corners and grey backgrounds
+local button = window:AddButton("Click Me!", function()
+    print("Button clicked!")
+end)
+
+local slider = window:AddSlider("Volume", 0, 100, 50, function(value)
+    print("Volume:", value)
+end)
+
+local textBox = window:AddTextBox("Enter text...", function(text)
+    print("Text entered:", text)
+end)
+
+local label = window:AddLabel("Welcome to the UI!")
+
+local toggle = window:AddToggle("Enable Feature", false, function(state)
+    print("Toggle state:", state)
+end)
+
+-- You can update elements later
+wait(5)
+button.UpdateText("New Button Text")
+slider.UpdateText("Brightness")
+label.UpdateText("Updated Label!")
 ```
